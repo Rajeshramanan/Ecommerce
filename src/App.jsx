@@ -48,14 +48,12 @@ function App() {
     if (result) {
       setUser({ name: username });
     }
-    console.log("📋 Current Registered Users:", registeredUsers);
     return result;
   };
 
   const signup = (username, password) => {
     setRegisteredUsers(prev => {
       const updated = { ...prev, [username]: password };
-      console.log("📋 Current Registered Users:", updated);
       return updated;
     });
     setUser({ name: username });
